@@ -34,9 +34,10 @@ For student-level observations, we used the following IRB-approved procedure to 
 
 1. Near the start of the term, students watched a short video describing the study
    and were invited to complete an informed consent form.
-2. A colleague (not the instructor) collected the forms, so the instructor did not know which students consented.
-3. The colleague used the list of consenting students and the instructor's team assignments
-   to select the students to observe, and gave the observer photos of those students.
+2. A colleague (not the instructor) collected the forms, so the instructor did not know which students consented,
+   and gave the observer a list of consenting students. The observer also received a photo roster.
+3. At the start of each class period, the observer selected 8-12 consenting students to observe,
+   based on who was present, where they sat, and their team.
 
 New observers should practice coding with classroom videos before observing a live class,
 and compare their codes with an experienced observer.
